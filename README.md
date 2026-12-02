@@ -1,17 +1,13 @@
-# 2026 Global Maritime Vessel Valuation Index (ShipsTrading.com)
+# Q4 2026 Global Vessel Valuation Matrix & Shipyard Delivery Pipeline (ShipsTrading.com)
 
-Open institutional dataset tracking verified global second-hand bulk carrier and oil/chemical tanker S&P (Sale & Purchase) transactions, shipyard pricing spreads, and maritime asset arbitrage benchmarks.
+Open institutional maritime valuation dataset tracking Newbuilding, Prompt Resale, 5-Year, 10-Year, and 15-Year vessel prices, 1-year time charter benchmarks, and 2026–2028 global shipyard delivery schedules.
 
-## Latest Release: December 2026 (`v2026.12`)
-- **Dataset File:** `december-2026-ship-sp-dataset.csv` (22 verified global S&P transactions: 17 bulk carriers & 5 oil/chemical tankers)
-- **Full Market Analysis & Charts:** [+$13M Bulker Profit & $576M Tanker Arbitrage: Dec 2026 S&P Ship Valuation Report](https://shipstrading.com/december-2026-ship-sp-arbitrage-valuation-report/)
-- **Macro Context (30 Nov 2026):** BDI 3,079 | BCI 4,846 | BPI 2,345 | BSI 1,814 | BHSI 1,093 | BDTI 5,040 | BCTI 2,493
+## Key Dataset Highlights (`v2026.12-matrix`)
+- **Dataset File:** `q4-2026-vessel-valuation-orderbook-matrix.csv`
+- **Full Research Report & 2.5D Charts:** [Why 15-Year-Old Tankers Cost More Than Newbuilds: Q4 2026 Vessel Valuation & Orderbook Matrix](https://shipstrading.com/why-15-year-old-tankers-cost-more-than-newbuilds-q4-2026-valuation/)
+- **Key Finding:** 15-year-old VLCCs ($160.4M) trade at a +$28.9M (+22.0%) premium over newbuildings ($131.5M) due to the 2026 delivery trough (only 5 VLCCs scheduled globally).
 
-## Direct-Owner Vessel Inventory & S&P Desk
+## Direct-Owner Vessel Inventory
 - **Platform Home:** [ShipsTrading.com](https://shipstrading.com/)
 - **Bulk Carriers for Sale:** [https://shipstrading.com/bulk-carrier-for-sale/](https://shipstrading.com/bulk-carrier-for-sale/)
 - **Oil Tankers for Sale:** [https://shipstrading.com/oil-tanker-for-sale/](https://shipstrading.com/oil-tanker-for-sale/)
-- **Chemical Tankers for Sale:** [https://shipstrading.com/chemical-tanker-for-sale/](https://shipstrading.com/chemical-tanker-for-sale/)
-
-## Citation
-If you use this dataset in maritime research, valuation models, or industry reports, please cite **ShipsTrading Maritime Intelligence** using the `CITATION.cff` file in this repository or link back to [ShipsTrading.com](https://shipstrading.com/).

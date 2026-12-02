@@ -1,16 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this dataset in your research or market reports, please cite it as below."
-title: "December 2026 Global Dry Bulk & Tanker S&P Transaction Benchmarks (22 Vessels)"
-version: "2026.12"
-date-released: "2026-12-01"
+title: "Q4 2026 Global Vessel Valuation Matrix & Shipyard Delivery Pipeline (2026–2028)"
+version: "2026.12-matrix"
+date-released: "2026-12-02"
 authors:
   - name: "ShipsTrading Maritime Intelligence"
     website: "https://shipstrading.com/"
-url: "https://shipstrading.com/december-2026-ship-sp-arbitrage-valuation-report/"
+url: "https://shipstrading.com/why-15-year-old-tankers-cost-more-than-newbuilds-q4-2026-valuation/"
 repository-code: "https://github.com/simonlinzheyu/2026-global-maritime-vessel-valuation-index"
 keywords:
   - "Second-Hand Ship Valuation"
-  - "Maritime S&P"
-  - "Bulk Carrier Prices"
-  - "Oil Tanker Resale"
-  - "Baltic Dry Index"
+  - "VLCC Resale Price"
+  - "Shipyard Orderbook"
+  - "Maritime Asset Valuation"

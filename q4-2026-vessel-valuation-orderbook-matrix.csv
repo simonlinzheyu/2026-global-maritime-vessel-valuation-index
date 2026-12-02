@@ -1,0 +1,11 @@
+Sector,Vessel_Class,DWT_Range,Newbuild_USD_M,Prompt_Resale_USD_M,Age_5Yr_USD_M,Age_10Yr_USD_M,Age_15Yr_USD_M,One_Yr_TC_USD_Day,Deliveries_2026,Deliveries_2027,Deliveries_2028,Total_Orderbook
+Tanker,VLCC,300000,131.5,230.0,210.0,186.0,160.4,253500,5,68,107,180
+Tanker,Suezmax,150000,90.5,142.0,126.0,111.0,93.2,155750,8,50,78,136
+Tanker,Aframax,110000,78.0,101.0,86.0,73.4,60.6,85750,16,81,82,179
+Tanker,Panamax Tanker,70000,62.5,,,,68250,3,30,20,53
+Tanker,MR Product Tanker,51000,52.5,60.0,52.2,42.2,30.2,38750,119,319,223,661
+Dry Bulk,Capesize,180000,76.5,85.0,76.0,60.0,41.0,32494,17,100,108,225
+Dry Bulk,Kamsarmax/Panamax,82000,38.5,47.0,42.0,34.0,23.0,18500,34,173,149,356
+Dry Bulk,Ultramax,63000,36.0,45.0,39.0,,,,41,217,198,456
+Dry Bulk,Supramax,56000,,,,30.5,20.3,17250,,,
+Dry Bulk,Handysize,38000,,,,,,,,37,127,88,252
