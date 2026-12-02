@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this dataset in your research or market reports, please cite it as below."
-title: "Q4 2026 Global Tanker, Stainless Chemical Carrier & Bulk Carrier S&P Benchmarks (18 Vessels)"
-version: "2026.12-sp18"
+title: "Q4 2026 Global Shipyard Newbuilding Mega-Orders & Chinese Yard Pricing Dataset (15 Series)"
+version: "2026.12-orders15"
 date-released: "2026-12-02"
 authors:
   - name: "ShipsTrading Maritime Intelligence"
     website: "https://shipstrading.com/"
-url: "https://shipstrading.com/2026-ship-valuation-matrix-newbuild-5-10-15-year-price-benchmarks/"
+url: "https://shipstrading.com/maersk-msc-greek-owners-chinese-shipyards-mega-orders-2026-sp/"
 repository-code: "https://github.com/simonlinzheyu/2026-global-maritime-vessel-valuation-index"
 keywords:
-  - "Stainless Steel Chemical Tanker Price"
-  - "MR Tanker Valuation"
-  - "Second-Hand Bulk Carrier Prices"
-  - "Maritime S&P Benchmarks"
+  - "Chinese Shipyard Newbuilding Prices"
+  - "Container Ship Orders 2026"
+  - "Hengli Heavy Industry"
+  - "Hudong-Zhonghua"

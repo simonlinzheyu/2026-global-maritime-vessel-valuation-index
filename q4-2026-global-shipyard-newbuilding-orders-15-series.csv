@@ -1,0 +1,16 @@
+Sector,Quantity,Capacity_Size,Shipyard,Country_Yard,Buyer,Delivery_Window,Contract_Price_USD_M,Remarks
+Container,12+12,24000 TEU,Hudong-Zhonghua,China,Maersk,2029-2030,240.0,LNG Dual-Fuel
+Container,3,21000 TEU,Shanghai Waigaoqiao (SWS),China,MSC,2029,225.0,Ultra-Large Container
+Gas Carrier,1,10200 CBM,Jiangnan Shipyard,China,Zhejiang Jiahua Energy,2030,165.0,Liquefied Hydrocarbon Carrier
+Tanker (VLCC),3,320000 DWT,IMI,Saudi Arabia,Bahri,2029-2030,150.3,Crude VLCC
+Car Carrier (PCTC),4+8,9900 CEU,CM Jinling,China,Wallenius Wilhelmsen,2030-2032,125.0,LNG Dual-Fuel PCTC
+Container,2+2,7100 TEU,Dalian Shipbuilding,China,Namsung Shipping,2030-2031,89.0,Mid-Size Container
+Gas Carrier,1,9000 CBM,COSCO Dalian,China,COSCO Shipping Energy,2028,50.2,VLEC LNG Dual-Fuel
+Chemical Tanker,6,13000 DWT,Nantong Rainbow,China,Veritas Tankers,2029,41.3,Duplex Stainless Steel
+Bulker (Kamsarmax),4,82000 DWT,Hengli Heavy Industry,China,Pavimar,2029,38.0,Kamsarmax
+Tanker (Product),10,4000 DWT,Hunan Jinhang,China,Nanjing Tanker,2027,28.7,Coastal/Regional Product
+Tanker (VLCC),2+2,306000 DWT,Hengli Heavy Industry,China,Venergy Maritime,Q1 2029,,VLCC
+Bulker (Ultramax),6,64500 DWT,Nantong Xiangyu,China,Meadway Bulkers,2029-2030,,Ultramax
+Container,4,3700 TEU,Chengxi Shipyard,China,Peter Dohle,Undisclosed,,MARIC Hercules 3700
+Container,6,3100 TEU,Guangzhou Huangpu Wenchong,China,KMTC,2030-2031,,Feeder Container
+Bulker,2,3000 DWT,Shandong Xinneng,China,Zijin Mining,Undisclosed,,River/Coastal Bulk

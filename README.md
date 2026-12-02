@@ -1,12 +1,12 @@
-# Q4 2026 Global Tanker, Stainless Chemical Carrier & Bulk Carrier S&P Benchmarks (18 Vessels)
+# Q4 2026 Global Shipyard Newbuilding Mega-Orders & Chinese Yard Pricing Dataset
 
-Verified global second-hand sale and purchase (S&P) transaction dataset compiled by **ShipsTrading Maritime Intelligence**, covering 12 bulk carriers and 6 oil/stainless steel chemical tankers.
+Open maritime intelligence dataset compiled by **ShipsTrading Maritime Intelligence**, tracking 15 global newbuilding contracting series across major Chinese and international shipyards (2027–2032 delivery schedules) and contract price benchmarks.
 
-## Release Details (`v2026.12-sp18`)
-- **Dataset File:** `q4-2026-tanker-chemical-bulker-sp-sales-18-vessels.csv`
-- **Full Valuation Matrix & Charts:** [2026 Ship Valuation Matrix: Newbuild, Resale, 5-, 10- & 15-Year Price Benchmarks Across Tankers & Bulkers](https://shipstrading.com/2026-ship-valuation-matrix-newbuild-5-10-15-year-price-benchmarks/)
+## Release Details (`v2026.12-orders15`)
+- **Dataset File:** `q4-2026-global-shipyard-newbuilding-orders-15-series.csv`
+- **Full Market Analysis & 2.5D Charts:** [Maersk, MSC & Greek Owners Rush to Chinese Yards: 15 Mega-Orders & Q4 2026 S&P Benchmarks](https://shipstrading.com/maersk-msc-greek-owners-chinese-shipyards-mega-orders-2026-sp/)
 
-## Direct-Owner Vessel Inventory
-- **Chemical Tankers for Sale:** [https://shipstrading.com/chemical-tanker-for-sale/](https://shipstrading.com/chemical-tanker-for-sale/)
-- **Oil Tankers for Sale:** [https://shipstrading.com/oil-tanker-for-sale/](https://shipstrading.com/oil-tanker-for-sale/)
+## Direct-Owner Vessel & Newbuild Resale Inventory
+- **Container Ships for Sale:** [https://shipstrading.com/container-ship-for-sale/](https://shipstrading.com/container-ship-for-sale/)
 - **Bulk Carriers for Sale:** [https://shipstrading.com/bulk-carrier-for-sale/](https://shipstrading.com/bulk-carrier-for-sale/)
+- **Full Vessel Inventory:** [https://shipstrading.com/ship-inventory/](https://shipstrading.com/ship-inventory/)
