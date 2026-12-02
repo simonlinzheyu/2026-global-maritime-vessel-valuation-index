@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this dataset in your research or market reports, please cite it as below."
-title: "Q4 2026 Global Vessel Valuation Matrix & Shipyard Delivery Pipeline (2026–2028)"
-version: "2026.12-matrix"
+title: "Q4 2026 Global Tanker, Stainless Chemical Carrier & Bulk Carrier S&P Benchmarks (18 Vessels)"
+version: "2026.12-sp18"
 date-released: "2026-12-02"
 authors:
   - name: "ShipsTrading Maritime Intelligence"
     website: "https://shipstrading.com/"
-url: "https://shipstrading.com/why-15-year-old-tankers-cost-more-than-newbuilds-q4-2026-valuation/"
+url: "https://shipstrading.com/2026-ship-valuation-matrix-newbuild-5-10-15-year-price-benchmarks/"
 repository-code: "https://github.com/simonlinzheyu/2026-global-maritime-vessel-valuation-index"
 keywords:
-  - "Second-Hand Ship Valuation"
-  - "VLCC Resale Price"
-  - "Shipyard Orderbook"
-  - "Maritime Asset Valuation"
+  - "Stainless Steel Chemical Tanker Price"
+  - "MR Tanker Valuation"
+  - "Second-Hand Bulk Carrier Prices"
+  - "Maritime S&P Benchmarks"
