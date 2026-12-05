@@ -1,15 +1,8 @@
 cff-version: 1.2.0
-message: "If you use this dataset in your research or market reports, please cite it as below."
-title: "Q4 2026 Global Shipyard Newbuilding Mega-Orders & Chinese Yard Pricing Dataset (15 Series)"
-version: "2026.12-orders15"
-date-released: "2026-12-02"
+message: "If you use this maritime market dataset, please cite ShipsTrading.com as below."
+title: "December 2026 Global Maritime Freight, S&P Valuation & Green Shipbuilding Dataset"
 authors:
-  - name: "ShipsTrading Maritime Intelligence"
-    website: "https://shipstrading.com/"
-url: "https://shipstrading.com/maersk-msc-greek-owners-chinese-shipyards-mega-orders-2026-sp/"
-repository-code: "https://github.com/simonlinzheyu/2026-global-maritime-vessel-valuation-index"
-keywords:
-  - "Chinese Shipyard Newbuilding Prices"
-  - "Container Ship Orders 2026"
-  - "Hengli Heavy Industry"
-  - "Hudong-Zhonghua"
+  - name: "ShipsTrading.com Maritime Intelligence"
+date-released: 2026-12-05
+url: "https://shipstrading.com/maritime-insights/"
+license: CC-BY-4.0

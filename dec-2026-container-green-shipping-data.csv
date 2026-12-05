@@ -1,0 +1,14 @@
+Date,Segment,Index_Or_Project,Trade_Lane_Or_Spec,Value,Unit,Weekly_Change,Notes
+2026-12-04,Container Spot,SCFI Composite,Shanghai Containerized Freight Index,3606.44,Points,+1.0%,Up 36.90 points week-on-week
+2026-12-04,Container Contract,CCFI Composite,China Containerized Freight Index,1885.80,Points,-1.1%,Contract-weighted index edged lower
+2026-12-04,Container Spot,FBX Global,Freightos Baltic Weighted Average,3483,USD/FEU,+96 USD,Rose from 3387 points previous week
+2026-12-04,Container Spot,SCFI North Europe,Asia-North Europe Base Ports (40ft),4063,USD/FEU,+8.5%,20ft TEU at $2623 (+7.7%); FBX11 at $4368/FEU (+$846)
+2026-12-04,Container Spot,SCFI Mediterranean,Asia-Mediterranean Base Ports (40ft),6064,USD/FEU,+5.2%,20ft TEU at $4394 (+3.1%); FBX13 at $7011/FEU (+$1440)
+2026-12-04,Container Spot,SCFI South America,Asia-Santos (40ft),4236,USD/FEU,+13.4%,20ft TEU at $4036 (+11.7%) on tighter capacity
+2026-12-04,Container Spot,SCFI US West Coast,Asia-USWC (40ft),6091,USD/FEU,-4.2%,FBX01 fell $753 to $6654/FEU
+2026-12-04,Container Spot,SCFI US East Coast,Asia-USEC (40ft),8096,USD/FEU,-2.0%,FBX03 fell $713 to $8341/FEU
+2026-12-04,Container Spot,SCFI Persian Gulf,Asia-Persian Gulf (20ft),6961,USD/TEU,+2.6%,Supported by regional demand
+2026-12-04,Container Spot,SCFI ANZ,Asia-Australia/New Zealand (20ft),1553,USD/TEU,-6.8%,Continued post-peak adjustment
+2026-12-04,Newbuild Orders,ULCV 24000 TEU,CMA CGM & Yang Ming Commitments,18,Vessels,New Orders,CMA CGM (12) + Yang Ming (6); reinforces Chinese yard share
+2026-12-04,Green Shipbuilding,Spirit of Toulouse,6-Rotor Sail + Methanol Ro-Ro,17.5,Percent Fuel Saving,15-20% Range,Delivered by CSSC Wuchang; zero SOx and >80% NOx reduction
+2026-12-01,Green Bunkering,Chinese Ports,Shenzhen & Dalian Green Methanol,1950,Metric Tons Bunkered,Multi-Port Rollout,500 mt STS in Shenzhen (Nov 30) + 1450 mt bonded in Dalian (Dec 1)

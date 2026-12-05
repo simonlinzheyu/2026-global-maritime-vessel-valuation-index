@@ -1,12 +1,17 @@
-# Q4 2026 Global Shipyard Newbuilding Mega-Orders & Chinese Yard Pricing Dataset
+# December 2026 Global Maritime Freight, S&P Valuation & Green Shipbuilding Dataset
 
-Open maritime intelligence dataset compiled by **ShipsTrading Maritime Intelligence**, tracking 15 global newbuilding contracting series across major Chinese and international shipyards (2027–2032 delivery schedules) and contract price benchmarks.
+**Publisher:** [ShipsTrading.com Maritime Intelligence](https://shipstrading.com/maritime-insights/)  
+**Release Date:** December 5, 2026  
+**Data Coverage:** Dry Bulk (BDI, BCI, C5, C3), Crude Tankers (VLCC TD3C, Suezmax, Strait of Hormuz War Risk), Secondhand Ship Price Index (SPI), South Asian Demolition, Container Spot Rates (SCFI, FBX), 24,000 TEU Orders, and Wind-Methanol Propulsion.
 
-## Release Details (`v2026.12-orders15`)
-- **Dataset File:** `q4-2026-global-shipyard-newbuilding-orders-15-series.csv`
-- **Full Market Analysis & 2.5D Charts:** [Maersk, MSC & Greek Owners Rush to Chinese Yards: 15 Mega-Orders & Q4 2026 S&P Benchmarks](https://shipstrading.com/maersk-msc-greek-owners-chinese-shipyards-mega-orders-2026-sp/)
+## 1. Linked Institutional Research Reports
+* **Report 1 (Dry Bulk, Tankers & S&P):** [Capesize Surge, $1M/Day VLCCs & Weak Scrap: Dec 2026 S&P Strategy](https://shipstrading.com/maritime-insights/december-2026-dry-bulk-tanker-sp-demolition-strategy/)
+* **Report 2 (Container & Green Fleet):** [Asia-Europe Freight Surge, 24k TEU Orders & Wind-Methanol Ships](https://shipstrading.com/maritime-insights/asia-europe-container-rates-24k-teu-orders-green-shipping-2026/)
+* **Live Audited Vessel Directory:** [ShipsTrading Master Fleet Inventory (2,700+ Vessels)](https://shipstrading.com/ship-inventory/)
 
-## Direct-Owner Vessel & Newbuild Resale Inventory
-- **Container Ships for Sale:** [https://shipstrading.com/container-ship-for-sale/](https://shipstrading.com/container-ship-for-sale/)
-- **Bulk Carriers for Sale:** [https://shipstrading.com/bulk-carrier-for-sale/](https://shipstrading.com/bulk-carrier-for-sale/)
-- **Full Vessel Inventory:** [https://shipstrading.com/ship-inventory/](https://shipstrading.com/ship-inventory/)
+## 2. Dataset Files
+1. `dec-2026-dry-bulk-tanker-sp-data.csv` — Benchmark freight indices, daily TCE earnings, war-risk insurance metrics, secondhand vessel price indices (SPI), and demolition indicators as of December 4, 2026.
+2. `dec-2026-container-green-shipping-data.csv` — Container spot freight rates across East-West and North-South corridors (SCFI & FBX), 24,000 TEU ULCV orders, and wind-assisted methanol propulsion benchmarks.
+
+## 3. Citation & Licensing
+Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Please attribute **ShipsTrading.com** with a link to [https://shipstrading.com/](https://shipstrading.com/).
