@@ -15,3 +15,14 @@
 
 ## 3. Citation & Licensing
 Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Please attribute **ShipsTrading.com** with a link to [https://shipstrading.com/](https://shipstrading.com/).
+---
+
+## Live Audited Fleet Benchmarks & Cross-Platform Mirrors
+- **Canonical Live Source:** [ShipsTrading.com Global Vessel Purchase Hub](https://shipstrading.com/ships-for-sale-hub/)
+- **Kaggle Official DOI:** [10.34740/kaggle/dsv/24549870](https://doi.org/10.34740/kaggle/dsv/24549870)
+- **Hugging Face Dataset:** [ShipsTrading on Hugging Face](https://huggingface.co/datasets/ShipsTrading/commercial-vessel-sp-valuation-benchmarks-2026)
+- **Files Included:** `shipstrading-2026-sp-valuation-matrix-by-segment.csv` (segment USD/DWT matrix) and `shipstrading-2026-audited-commercial-fleet-benchmarks.csv` (880+ desensitized fleet benchmarks).
+
+## Remote MCP Server Endpoint
+- **MCP Manifest:** `https://shipstrading.com/.well-known/mcp.json`
+- **MCP Endpoint:** `https://shipstrading.com/wp-json/shipstrading/v1/mcp`
